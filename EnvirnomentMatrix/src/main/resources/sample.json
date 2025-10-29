@@ -1,0 +1,52 @@
+{
+  "aimId": "600002533",
+  "applicationName": "Identity-Authorization",
+  "projects": [
+    {
+      "project": "identity_authz",
+      "services": [
+        {
+          "serviceName": "allow-token",
+          "serviceStatus": "LIVE",
+          "applicationDomain": "Intranet",
+          "hostingPlatform": "HYDRA",
+          "environments": [
+            {
+              "environmentName": "E1",
+              "hydraGtm": "allowtokenhydra-dev.igdha-e2sddc2.aexp.com",
+              "canonicalNameHydra": "allowtokenhydra-dev.igdha-e2sddc2.aexp.com",
+              "ecpGtm": "",
+              "firewallProfile": "",
+              "zones": [
+                {
+                  "zoneName": "Zone A",
+                  "vipName": "allowtokenhydra-dev.igdha-e2sddc2.aexp.com",
+                  "vipIp": "10.7.78.100",
+                  "f5Device": [
+                    "phx-ipce2sddc2lb2a",
+                    "phx-ipce2sddc2lb2b"
+                  ],
+                  "podCount": "",
+                  "cpu": { "value": "", "unit": "millicore" },
+                  "memory": { "value": "", "unit": "MB" }
+                },
+                {
+                  "zoneName": "Zone B",
+                  "vipName": "allowtokenhydra-dev.igdha-e2sddc2.aexp.com",
+                  "vipIp": "10.7.198.252",
+                  "f5Device": [
+                    "phx-ipce2sddc2lb3a",
+                    "phx-ipce2sddc2lb3b"
+                  ],
+                  "podCount": "1",
+                  "cpu": { "value": "250", "unit": "millicore" },
+                  "memory": { "value": "1500", "unit": "MB" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
