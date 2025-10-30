@@ -1,25 +1,17 @@
 package com.amex.identityops.environmentmatrix.hydra.service;
 
-import com.amex.identityops.exception.ConflictException;
-
-import com.amex.identityops.exception.ValidationException;
-
-import com.amex.identityops.environmentmatrix.hydra.model.EnvironmentMatrix;
-
-import com.amex.identityops.environmentmatrix.hydra.repository.EnvironmentMatrixRepository;
+import java.util.EnumSet;
+import java.util.Optional;
 
 import org.slf4j.Logger;
-
 import org.slf4j.LoggerFactory;
-
 import org.springframework.beans.factory.annotation.Autowired;
-
 import org.springframework.stereotype.Service;
 
-
-import java.util.EnumSet;
-
-import java.util.Optional;
+import com.amex.identityops.environmentmatrix.hydra.model.EnvironmentMatrix;
+import com.amex.identityops.environmentmatrix.hydra.repository.EnvironmentMatrixRepository;
+import com.amex.identityops.exception.ConflictException;
+import com.amex.identityops.exception.ValidationException;
 
 
 @Service
