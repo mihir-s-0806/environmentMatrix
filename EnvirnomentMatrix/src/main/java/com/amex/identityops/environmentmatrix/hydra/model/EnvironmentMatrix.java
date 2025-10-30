@@ -13,7 +13,7 @@ import javax.validation.constraints.Size;
 import java.util.List;
 import java.util.Map;
 
-@Document(collection = "EnvironmentMatrix")
+@Document(collection = "EnvMatrix")
 @JsonInclude(JsonInclude.Include.NON_NULL)
 @Getter
 @Setter
